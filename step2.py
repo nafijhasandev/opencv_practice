@@ -6,8 +6,10 @@
 # cv2.destroyAllWindows()
 
 import cv2
+
 img=cv2.imread("photo.png",0)
 img1=cv2.imread("photo.png",1)
+
 if img is None or img1 is None:
     print("Not Found")
     exit()
