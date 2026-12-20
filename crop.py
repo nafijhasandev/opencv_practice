@@ -18,3 +18,12 @@ cv2.destroyAllWindows()
 img2=img.copy()
 img2[:,:,2]=0
 img2[0:50,0:50]=[0,255,0]
+print("this is croperd image:",h//4)
+print(3*h//4)
+print("this is w:",w//4)
+
+print("this is:",3*w//4)
+
+img2=img.copy()
+
+
